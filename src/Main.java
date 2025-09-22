@@ -26,7 +26,7 @@ public class Main {
 
 // Task 3
 
-        int year = 250;
+        int year = 2000;
 
         if (year > 1584 && year % 4 == 0){
             if (year % 100 != 0 || year % 400 == 0){
